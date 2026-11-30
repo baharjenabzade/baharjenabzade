@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" fill="none">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0D0B1E"/><stop offset=".55" stop-color="#15103A"/><stop offset="1" stop-color="#0A1B2B"/>
+  </linearGradient>
+  <linearGradient id="spring" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+    <stop offset="0" stop-color="#FF8FB1"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#5EEAD4"/>
+  </linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="1" fill="#ffffff" opacity=".06"/>
+  </pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="card"><rect width="1200" height="330" rx="18"/></clipPath></defs>
+<style>
+  .sans{font-family:'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif} .mono{font-family:'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, monospace}
+  .card{opacity:0;animation:rise .8s ease-out forwards} @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1200" height="330" fill="url(#bg)"/>
+  <rect width="1200" height="330" fill="url(#dots)"/>
+  <g class="card" style="animation-delay:0.0s">
+    <rect x="30" y="24" width="270" height="282" rx="16" fill="#ffffff" fill-opacity=".035" stroke="#A78BFA" stroke-opacity=".35"/>
+    <rect x="54" y="24" width="60" height="3" rx="1.5" fill="#A78BFA"/>
+    <circle cx="165.0" cy="118" r="16" fill="#A78BFA" fill-opacity=".15" stroke="#A78BFA" stroke-width="2"/>
+    <path d="M159.0,114h12M159.0,119h12M159.0,124h12" stroke="#A78BFA" stroke-width="2" stroke-linecap="round"/>
+    <line x1="165.0" y1="118" x2="95.0" y2="88" stroke="#A78BFA" stroke-opacity=".3" stroke-dasharray="3 4"/>
+    <rect x="84.0" y="80" width="22" height="16" rx="3" fill="#0D0B1E" stroke="#EDEBFF" stroke-opacity=".7"/>
+    <circle r="3" fill="#5EEAD4" filter="url(#glow)"><animateMotion path="M95.0,88 L165.0,118" dur="2s" begin="0.0s" repeatCount="indefinite"/></circle>
+    <circle r="3" fill="#FF8FB1" filter="url(#glow)" opacity="0"><animateMotion path="M165.0,118 L95.0,88" dur="2s" begin="1.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="2s" begin="1.0s" repeatCount="indefinite"/></circle>
+    <line x1="165.0" y1="118" x2="235.0" y2="88" stroke="#A78BFA" stroke-opacity=".3" stroke-dasharray="3 4"/>
+    <rect x="224.0" y="80" width="22" height="16" rx="3" fill="#0D0B1E" stroke="#EDEBFF" stroke-opacity=".7"/>
+    <circle r="3" fill="#5EEAD4" filter="url(#glow)"><animateMotion path="M235.0,88 L165.0,118" dur="2s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle r="3" fill="#FF8FB1" filter="url(#glow)" opacity="0"><animateMotion path="M165.0,118 L235.0,88" dur="2s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="2s" begin="1.5s" repeatCount="indefinite"/></circle>
+    <line x1="165.0" y1="118" x2="95.0" y2="152" stroke="#A78BFA" stroke-opacity=".3" stroke-dasharray="3 4"/>
+    <rect x="84.0" y="144" width="22" height="16" rx="3" fill="#0D0B1E" stroke="#EDEBFF" stroke-opacity=".7"/>
+    <circle r="3" fill="#5EEAD4" filter="url(#glow)"><animateMotion path="M95.0,152 L165.0,118" dur="2s" begin="1.0s" repeatCount="indefinite"/></circle>
+    <circle r="3" fill="#FF8FB1" filter="url(#glow)" opacity="0"><animateMotion path="M165.0,118 L95.0,152" dur="2s" begin="2.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="2s" begin="2.0s" repeatCount="indefinite"/></circle>
+    <line x1="165.0" y1="118" x2="235.0" y2="152" stroke="#A78BFA" stroke-opacity=".3" stroke-dasharray="3 4"/>
+    <rect x="224.0" y="144" width="22" height="16" rx="3" fill="#0D0B1E" stroke="#EDEBFF" stroke-opacity=".7"/>
+    <circle r="3" fill="#5EEAD4" filter="url(#glow)"><animateMotion path="M235.0,152 L165.0,118" dur="2s" begin="1.5s" repeatCount="indefinite"/></circle>
+    <circle r="3" fill="#FF8FB1" filter="url(#glow)" opacity="0"><animateMotion path="M165.0,118 L235.0,152" dur="2s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="2s" begin="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="165.0" cy="118" r="16" stroke="#A78BFA" fill="none"><animate attributeName="r" values="16;30" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="54" y="222" class="sans" font-size="21" font-weight="700" fill="#EDEBFF">Federated Learning</text>
+    <text x="54" y="250" class="sans" font-size="14.5" fill="#A6A3C7">Personalized FL, secure</text>
+    <text x="54" y="271" class="sans" font-size="14.5" fill="#A6A3C7">clustering &amp; selective</text>
+    <text x="54" y="292" class="sans" font-size="14.5" fill="#A6A3C7">encryption. Privacy by design.</text>
+  </g>
+  <g class="card" style="animation-delay:0.15s">
+    <rect x="320" y="24" width="270" height="282" rx="16" fill="#ffffff" fill-opacity=".035" stroke="#FF8FB1" stroke-opacity=".35"/>
+    <rect x="344" y="24" width="60" height="3" rx="1.5" fill="#FF8FB1"/>
+    <path d="M455.0,80 L515.0,148 L395.0,148 Z" stroke="#FF8FB1" stroke-opacity=".35" stroke-dasharray="4 5"><animate attributeName="stroke-dashoffset" from="0" to="-18" dur="1s" repeatCount="indefinite"/></path>
+    <circle cx="455.0" cy="80" r="17" fill="#0D0B1E" stroke="#FF8FB1" stroke-width="2"/>
+    <circle cx="450.0" cy="78" r="2.2" fill="#EDEBFF"/><circle cx="460.0" cy="78" r="2.2" fill="#EDEBFF"/>
+    <path d="M450.0,86 q5,4 10,0" stroke="#EDEBFF" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="395.0" cy="148" r="17" fill="#0D0B1E" stroke="#A78BFA" stroke-width="2"/>
+    <circle cx="390.0" cy="146" r="2.2" fill="#EDEBFF"/><circle cx="400.0" cy="146" r="2.2" fill="#EDEBFF"/>
+    <path d="M390.0,154 q5,4 10,0" stroke="#EDEBFF" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="515.0" cy="148" r="17" fill="#0D0B1E" stroke="#5EEAD4" stroke-width="2"/>
+    <circle cx="510.0" cy="146" r="2.2" fill="#EDEBFF"/><circle cx="520.0" cy="146" r="2.2" fill="#EDEBFF"/>
+    <path d="M510.0,154 q5,4 10,0" stroke="#EDEBFF" stroke-width="1.6" stroke-linecap="round"/>
+    <circle r="3.4" fill="#5EEAD4" filter="url(#glow)"><animateMotion path="M455.0,80 L515.0,148 L395.0,148 Z" dur="4.5s" begin="0.0s" repeatCount="indefinite"/></circle>
+    <circle r="3.4" fill="#FF8FB1" filter="url(#glow)"><animateMotion path="M455.0,80 L515.0,148 L395.0,148 Z" dur="4.5s" begin="-1.5s" repeatCount="indefinite"/></circle>
+    <circle r="3.4" fill="#A78BFA" filter="url(#glow)"><animateMotion path="M455.0,80 L515.0,148 L395.0,148 Z" dur="4.5s" begin="-3.0s" repeatCount="indefinite"/></circle>
+    <text x="344" y="222" class="sans" font-size="21" font-weight="700" fill="#EDEBFF">LLMs &amp; Agents</text>
+    <text x="344" y="250" class="sans" font-size="14.5" fill="#A6A3C7">Fine-tuning with LoRA/PEFT,</text>
+    <text x="344" y="271" class="sans" font-size="14.5" fill="#A6A3C7">RAG, and multi-agent systems</text>
+    <text x="344" y="292" class="sans" font-size="14.5" fill="#A6A3C7">that reason together.</text>
+  </g>
+  <g class="card" style="animation-delay:0.3s">
+    <rect x="610" y="24" width="270" height="282" rx="16" fill="#ffffff" fill-opacity=".035" stroke="#5EEAD4" stroke-opacity=".35"/>
+    <rect x="634" y="24" width="60" height="3" rx="1.5" fill="#5EEAD4"/>
+    <rect x="695.0" y="73" width="100" height="90" rx="8" fill="#0D0B1E" stroke="#5EEAD4" stroke-opacity=".6"/>
+    <line x1="715.0" y1="73" x2="715.0" y2="163" stroke="#EDEBFF" stroke-opacity=".06"/>
+    <line x1="695.0" y1="91" x2="795.0" y2="91" stroke="#EDEBFF" stroke-opacity=".06"/>
+    <line x1="735.0" y1="73" x2="735.0" y2="163" stroke="#EDEBFF" stroke-opacity=".06"/>
+    <line x1="695.0" y1="109" x2="795.0" y2="109" stroke="#EDEBFF" stroke-opacity=".06"/>
+    <line x1="755.0" y1="73" x2="755.0" y2="163" stroke="#EDEBFF" stroke-opacity=".06"/>
+    <line x1="695.0" y1="127" x2="795.0" y2="127" stroke="#EDEBFF" stroke-opacity=".06"/>
+    <line x1="775.0" y1="73" x2="775.0" y2="163" stroke="#EDEBFF" stroke-opacity=".06"/>
+    <line x1="695.0" y1="145" x2="795.0" y2="145" stroke="#EDEBFF" stroke-opacity=".06"/>
+    <path d="M719.0,138 q8,-48 26,-46 q20,2 26,46 q-26,10 -52,0z" fill="#FF8FB1" fill-opacity=".25" stroke="#FF8FB1" stroke-width="1.6"><animate attributeName="fill-opacity" values=".05;.35;.05" dur="3s" repeatCount="indefinite"/></path>
+    <rect x="695.0" y="73" width="100" height="3" fill="#5EEAD4" filter="url(#glow)"><animate attributeName="y" values="73;160;73" dur="3s" repeatCount="indefinite"/></rect>
+    <path d="M695.0,66 h-12 v12" stroke="#5EEAD4" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M795.0,66 h12 v12" stroke="#5EEAD4" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M695.0,170 h-12 v-12" stroke="#5EEAD4" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M795.0,170 h12 v-12" stroke="#5EEAD4" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="634" y="222" class="sans" font-size="21" font-weight="700" fill="#EDEBFF">Computer Vision</text>
+    <text x="634" y="250" class="sans" font-size="14.5" fill="#A6A3C7">Segmentation, restoration and</text>
+    <text x="634" y="271" class="sans" font-size="14.5" fill="#A6A3C7">geometric deep learning with</text>
+    <text x="634" y="292" class="sans" font-size="14.5" fill="#A6A3C7">graph transformers.</text>
+  </g>
+  <g class="card" style="animation-delay:0.44999999999999996s">
+    <rect x="900" y="24" width="270" height="282" rx="16" fill="#ffffff" fill-opacity=".035" stroke="#FBBF24" stroke-opacity=".35"/>
+    <rect x="924" y="24" width="60" height="3" rx="1.5" fill="#FBBF24"/>
+    <line x1="955.0" y1="158" x2="1115.0" y2="158" stroke="#EDEBFF" stroke-opacity=".35"/>
+    <path d="M955.0,158 L990.0,78 L1030.0,158" stroke="#FF8FB1" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="200" stroke-dashoffset="200"><animate attributeName="stroke-dashoffset" values="200;0;0;200" keyTimes="0;.35;.8;1" dur="4s" begin="0.0s" repeatCount="indefinite"/></path>
+    <path d="M995.0,158 L1035.0,78 L1075.0,158" stroke="#A78BFA" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="200" stroke-dashoffset="200"><animate attributeName="stroke-dashoffset" values="200;0;0;200" keyTimes="0;.35;.8;1" dur="4s" begin="0.3s" repeatCount="indefinite"/></path>
+    <path d="M1040.0,158 L1080.0,78 L1115.0,158" stroke="#5EEAD4" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="200" stroke-dashoffset="200"><animate attributeName="stroke-dashoffset" values="200;0;0;200" keyTimes="0;.35;.8;1" dur="4s" begin="0.6s" repeatCount="indefinite"/></path>
+    <line x1="975.0" y1="74" x2="975.0" y2="158" stroke="#EDEBFF" stroke-opacity=".7" stroke-dasharray="3 3"><animate attributeName="x1" values="975.0;1095.0;975.0" dur="6s" repeatCount="indefinite"/><animate attributeName="x2" values="975.0;1095.0;975.0" dur="6s" repeatCount="indefinite"/></line>
+    <text x="924" y="222" class="sans" font-size="21" font-weight="700" fill="#EDEBFF">Explainable AI</text>
+    <text x="924" y="250" class="sans" font-size="14.5" fill="#A6A3C7">Fuzzy logic &amp; interpretable</text>
+    <text x="924" y="271" class="sans" font-size="14.5" fill="#A6A3C7">models — AI people can</text>
+    <text x="924" y="292" class="sans" font-size="14.5" fill="#A6A3C7">understand and trust.</text>
+  </g>
+</g>
+<rect x=".5" y=".5" width="1199" height="329" rx="17.5" stroke="url(#spring)" stroke-opacity=".35"/>
+</svg>
