@@ -20,17 +20,17 @@
 <g clip-path="url(#card)">
   <rect width="590" height="200" fill="url(#bg)"/>
   <rect width="590" height="200" fill="url(#dots)"/>
-  <rect width="6" height="200" fill="#FBBF24"/>
-  <circle cx="530" cy="60" r="70" fill="#FBBF24" opacity=".08"><animate attributeName="r" values="60;80;60" dur="5s" repeatCount="indefinite"/></circle>
+  <rect width="6" height="200" fill="#FB923C"/>
+  <circle cx="530" cy="60" r="70" fill="#FB923C" opacity=".08"><animate attributeName="r" values="60;80;60" dur="5s" repeatCount="indefinite"/></circle>
   <g transform="translate(530,60)">
-    <circle r="22" stroke="#FBBF24" stroke-opacity=".35" stroke-dasharray="3 5"/>
-    <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/><circle cx="22" r="4" fill="#FBBF24" filter="url(#glow)"/></g>
+    <circle r="22" stroke="#FB923C" stroke-opacity=".35" stroke-dasharray="3 5"/>
+    <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/><circle cx="22" r="4" fill="#FB923C" filter="url(#glow)"/></g>
     <path d="M-6,6 L6,-6 M-2,-6 H6 V2" stroke="#EDEBFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <text x="28" y="54" class="sans" font-size="27" font-weight="800" fill="#EDEBFF">Fuzzy Sentiment</text>
-  <text x="28" y="92" class="sans" font-size="15.5" fill="#A6A3C7">Unsupervised fuzzy rule-based system for</text>
-  <text x="28" y="115" class="sans" font-size="15.5" fill="#A6A3C7">sentiment &amp; emotion detection (AIsoft23).</text>
-  <rect x="28" y="150" width="70" height="28" rx="14" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".45"/><text x="40" y="169" class="mono" font-size="13" fill="#FBBF24">Python</text><rect x="105.6" y="150" width="108" height="28" rx="14" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".45"/><text x="117.6" y="169" class="mono" font-size="13" fill="#FBBF24">Fuzzy Logic</text><rect x="221.2" y="150" width="47" height="28" rx="14" fill="#FBBF24" fill-opacity=".12" stroke="#FBBF24" stroke-opacity=".45"/><text x="233.2" y="169" class="mono" font-size="13" fill="#FBBF24">NLP</text>
+  <text x="28" y="92" class="sans" font-size="15.5" fill="#A6A3C7">Unsupervised Mamdani fuzzy sentiment system —</text>
+  <text x="28" y="115" class="sans" font-size="15.5" fill="#A6A3C7">up to 83.7% accuracy (AISoft23).</text>
+  <rect x="28" y="150" width="70" height="28" rx="14" fill="#FB923C" fill-opacity=".12" stroke="#FB923C" stroke-opacity=".45"/><text x="40" y="169" class="mono" font-size="13" fill="#FB923C">Python</text><rect x="105.6" y="150" width="108" height="28" rx="14" fill="#FB923C" fill-opacity=".12" stroke="#FB923C" stroke-opacity=".45"/><text x="117.6" y="169" class="mono" font-size="13" fill="#FB923C">Fuzzy Logic</text><rect x="221.2" y="150" width="47" height="28" rx="14" fill="#FB923C" fill-opacity=".12" stroke="#FB923C" stroke-opacity=".45"/><text x="233.2" y="169" class="mono" font-size="13" fill="#FB923C">NLP</text>
 </g>
 <rect x=".5" y=".5" width="589" height="199" rx="17.5" stroke="url(#spring)" stroke-opacity=".35"/>
 </svg>

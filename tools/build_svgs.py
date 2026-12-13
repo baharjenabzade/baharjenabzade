@@ -17,60 +17,73 @@ from html import escape
 NAME = "Zahra Jenabzadeh"
 AKA = "aka Bahar — Persian for “spring” 🌸"
 ROLES = [
-    "AI Researcher & Engineer",
+    "AI Researcher & ML Engineer",
     "Federated Learning · Privacy",
     "LLMs & Multi-Agent Systems",
     "Computer Vision · Geometric DL",
 ]
-CHIPS = ["Shiraz, Iran", "CS Graduate", "Open to collaborations"]
+CHIPS = ["Shiraz, Iran", "B.Sc. Computer Engineering", "IELTS 8.0 · GRE 316"]
 
 TERMINAL = [
     ("cmd", "whoami"),
-    ("out", [("Zahra “Bahar” Jenabzadeh", "w"), (" — AI researcher & engineer · CS graduate · Shiraz, Iran", "m")]),
+    ("out", [("Zahra “Bahar” Jenabzadeh", "w"), (" — AI researcher & ML engineer · B.Sc. Computer Eng. · Shiraz", "m")]),
     ("cmd", "cat mission.txt"),
     ("out", [("Building intelligent, trustworthy and privacy-preserving AI that works in the real world.", "m")]),
     ("cmd", "ls ./research"),
-    ("out", [("federated-learning/  llm-finetuning/  multi-agent-systems/  computer-vision/  geometric-dl/", "v")]),
+    ("out", [("federated-learning/  peft-lora/  multi-agent-llms/  computer-vision/  geometric-dl/", "v")]),
     ("cmd", "cat now.txt"),
     ("out", [("▸ ", "t"), ("Graph transformers for rooftop image orthorectification @ Shiraz University", "m")]),
-    ("out", [("▸ ", "t"), ("Transformer + diffusion pipelines for teeth segmentation", "m")]),
+    ("out", [("▸ ", "t"), ("Shipping TYPECAST & AI BLOGGER — Gemini agents, RAG, Three.js", "m")]),
     ("cmd", "echo $PASSION"),
     ("out", [("“AI that learns from everyone — without exposing anyone.”", "p")]),
 ]
 
 PASSIONS = [
-    ("fl", "Federated Learning", ["Personalized FL, secure", "clustering & selective", "encryption. Privacy by design."]),
-    ("agents", "LLMs & Agents", ["Fine-tuning with LoRA/PEFT,", "RAG, and multi-agent systems", "that reason together."]),
-    ("cv", "Computer Vision", ["Segmentation, restoration and", "geometric deep learning with", "graph transformers."]),
+    ("fl", "Federated Learning", ["Personalized FL, homomorphic", "encryption, secure clustering", "and DP-SGD. Privacy by design."]),
+    ("agents", "LLMs & Agents", ["PEFT / LoRA fine-tuning, RAG", "and multi-agent systems", "that reason together."]),
+    ("cv", "Computer Vision", ["Segmentation, diffusion and", "geometric deep learning with", "graph transformers."]),
     ("xai", "Explainable AI", ["Fuzzy logic & interpretable", "models — AI people can", "understand and trust."]),
 ]
 
 TIMELINE = [
-    ("2026 — now", "Researcher", "Shiraz University", [
-        "Geometric DL: rooftop image orthorectification with local + global graph transformers",
-        "Teeth segmentation with transformers, data augmentation & diffusion-based generation",
+    ("Dec 2025 – now", "Research Assistant", "Shiraz University", [
+        "Transformer framework that turns rooftop perspective images into true orthographic views",
+        "Maps rooftop polygon vertices across coordinate spaces with local + global graph transformers",
     ]),
-    ("2025 — 2026", "AI Researcher / ML Engineer", "Canada Prime Jobs", [
-        "Multi-agent LLM systems for resume parsing and candidate–job matching",
-        "LLM-based assistant for mental-health screening (BehravanAI)",
+    ("Dec 2025 – Sep 2026", "Research Assistant", "Shiraz University", [
+        "Fine-tuned SOTA transformer models for dental image segmentation + data augmentation",
+        "Generated synthetic dental images with diffusion models to fight scarce medical data",
     ]),
-    ("2024 — 2025", "Research Intern", "IMDEA Networks Institute · Madrid", [
-        "SAFE-PFL: personalized federated learning with secure clustering & selective encryption",
-        "LoRA-based adaptation and communication-efficient distributed learning",
+    ("May 2024 – Oct 2025", "Research Assistant", "IMDEA Networks Institute · Madrid", [
+        "SAFE-PFL: encrypts only 10% of parameters with no accuracy loss, at 12.68% overhead",
+        "Homomorphic encryption, secure clustering, DP-SGD · follow-up: federated LoRA for LLMs",
     ]),
-    ("Teaching", "Teaching Assistant & Instructor", "Shiraz University · Hour of Code", [
-        "TA for Data Structures and Algorithm Design — labs, problem solving, grading",
-        "Taught programming to high-school students at Hour of Code",
+    ("Apr – Aug 2025", "ML Engineer / AI Researcher", "Canada Prime Jobs · Vancouver", [
+        "LLM multi-agent recruitment workflows with Gemini, prompt engineering and RAG",
+        "Data collection, evaluation and figures for two AI-recruitment manuscripts",
+    ]),
+    ("Mar – Oct 2023", "B.Sc. Thesis Researcher", "Shiraz University", [
+        "Unsupervised Mamdani fuzzy system fusing VADER, AFINN, TextBlob & SentiWordNet",
+        "Up to 83.7% accuracy, ~10% above prior fuzzy systems, with no large-scale training",
+    ]),
+    ("Jul – Sep 2022", "Web Development Intern", "Asre Andishe · Shiraz", [
+        "GIS web app showing XML data on maps with OpenLayers, GeoServer, WFS and WMS",
+    ]),
+    ("2019 – 2023", "Teaching & Community", "Shiraz University · IEEE WIE · ACM", [
+        "TA for 3 terms: Algorithm Design, Data Structures · math tutor at Alvand Institute",
+        "Assistant to the president, IEEE Women in Engineering · Hour of Code volunteer",
     ]),
 ]
 
 PROJECTS = [
-    ("behravan", "BehravanAI", "#FF8FB1", ["Multi-agent mental-health assistant that", "detects concerns and recommends next steps."], ["Python", "LangChain", "RAG"]),
-    ("safepfl", "SAFE-PFL", "#A78BFA", ["Efficient & secure personalized federated", "learning — secure clustering + encryption."], ["PyTorch", "FL", "LoRA"]),
-    ("smoothie", "Smoothie", "#5EEAD4", ["AI agent that coaches learners for the", "IELTS speaking test."], ["TypeScript", "AI Agent", "EdTech"]),
-    ("fuzzy", "Fuzzy Sentiment", "#FBBF24", ["Unsupervised fuzzy rule-based system for", "sentiment & emotion detection (AIsoft23)."], ["Python", "Fuzzy Logic", "NLP"]),
-    ("teeth", "Teeth Segmentation", "#60A5FA", ["SOTA segmentation models boosted with", "data augmentation & diffusion."], ["PyTorch", "Vision", "Medical"]),
-    ("gpt2", "GPT-2 Decipher", "#34D399", ["Fine-tuned GPT-2 small that learns to", "decipher encrypted text."], ["Python", "PyTorch", "NLP"]),
+    ("typecast", "TYPECAST", "#F472B6", ["Type a word on a 3D antique typewriter; Gemini", "sketches it in pencil and a vision judge scores it."], ["React", "Three.js", "Gemini"]),
+    ("aiblogger", "AI Blogger", "#FBBF24", ["Multi-stage agent that researches, plans and", "writes SEO-ready blog posts for any company."], ["Python", "LiteLLM", "RAG"]),
+    ("safepfl", "SAFE-PFL", "#A78BFA", ["Secure personalized FL: encrypts only 10% of", "parameters and defends reconstruction attacks."], ["PyTorch", "HE", "DP-SGD"]),
+    ("behravan", "BehravanAI", "#FF8FB1", ["Multi-agent assistant that spots mental-health", "concerns and routes to RAG-grounded agents."], ["LangChain", "RAG", "Streamlit"]),
+    ("smoothie", "Smoothie", "#5EEAD4", ["AI agent that coaches learners for the", "IELTS speaking test."], ["TypeScript", "AI Agent", "Docker"]),
+    ("fuzzy", "Fuzzy Sentiment", "#FB923C", ["Unsupervised Mamdani fuzzy sentiment system —", "up to 83.7% accuracy (AISoft23)."], ["Python", "Fuzzy Logic", "NLP"]),
+    ("teeth", "Teeth Segmentation", "#60A5FA", ["SOTA transformer segmentation boosted with", "augmentation & diffusion-generated images."], ["PyTorch", "Vision", "Diffusion"]),
+    ("gpt2", "GPT-2 Decipher", "#34D399", ["Inference pipeline for a fine-tuned GPT-2", "that deciphers encrypted text."], ["Python", "PyTorch", "NLP"]),
 ]
 
 FOOTER_QUOTE = "Always learning, researching, and building."
@@ -222,7 +235,7 @@ def hero():
         n = len(role)
         t0 = i * D
         times, widths = [0.0], [0.0]
-        type_dur, erase_dur = n * 0.055, n * 0.02
+        type_dur = n * 0.055
         for k in range(n + 1):
             times.append(t0 + 0.15 + k * 0.055); widths.append(k * cw)
         hold_end = t0 + 0.15 + type_dur + 1.9
@@ -366,23 +379,24 @@ def passions():
 # ─────────────────────────── TIMELINE ─────────────────────────────
 
 def timeline():
-    W, row, top = 1200, 132, 40
-    H = top + len(TIMELINE) * row + 10
-    lx = 250
+    W, top, lx = 1200, 40, 262
+    rows = [66 + 25 * len(b) for *_, b in TIMELINE]  # card height grows with bullet count
+    ys = [top + sum(r + 16 for r in rows[:i]) for i in range(len(rows))]
+    H = ys[-1] + rows[-1] + 30
     parts = [f"""  <line x1="{lx}" y1="{top}" x2="{lx}" y2="{H-30}" stroke="url(#vline)" stroke-width="3" stroke-linecap="round" stroke-dasharray="{H}" stroke-dashoffset="{H}">
-    <animate attributeName="stroke-dashoffset" to="0" dur="1.6s" fill="freeze"/></line>"""]
+    <animate attributeName="stroke-dashoffset" to="0" dur="2s" fill="freeze"/></line>"""]
     for i, (date, role, org, bullets) in enumerate(TIMELINE):
-        y = top + i * row
+        y = ys[i]
         color = [PINK, VIOLET, TEAL, "#FBBF24"][i % 4]
-        d = 0.3 + i * 0.35
+        d = 0.3 + i * 0.3
         parts.append(f"""  <g class="item" style="animation-delay:{d:.2f}s">
-    <text x="{lx-34}" y="{y+26}" text-anchor="end" class="mono" font-size="16" font-weight="700" fill="{color}">{e(date)}</text>
+    <text x="{lx-30}" y="{y+26}" text-anchor="end" class="mono" font-size="15" font-weight="700" fill="{color}">{e(date)}</text>
     <circle cx="{lx}" cy="{y+20}" r="9" fill="{BG1}" stroke="{color}" stroke-width="3"/>
     <circle cx="{lx}" cy="{y+20}" r="9" stroke="{color}" fill="none"><animate attributeName="r" values="9;20" dur="2.2s" begin="{d:.2f}s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.2s" begin="{d:.2f}s" repeatCount="indefinite"/></circle>
-    <rect x="{lx+34}" y="{y-4}" width="{W-lx-64}" height="{row-20}" rx="14" fill="#ffffff" fill-opacity=".035" stroke="{color}" stroke-opacity=".25"/>
-    <text x="{lx+58}" y="{y+26}" class="sans" font-size="20" font-weight="700" fill="{INK}">{e(role)} <tspan fill="{color}" font-weight="600" font-size="16">  @ {e(org)}</tspan></text>""")
+    <rect x="{lx+30}" y="{y-4}" width="{W-lx-60}" height="{rows[i]}" rx="14" fill="#ffffff" fill-opacity=".035" stroke="{color}" stroke-opacity=".25"/>
+    <text x="{lx+54}" y="{y+26}" class="sans" font-size="20" font-weight="700" fill="{INK}">{e(role)} <tspan fill="{color}" font-weight="600" font-size="16">  @ {e(org)}</tspan></text>""")
         for k, b in enumerate(bullets):
-            parts.append(f'    <text x="{lx+58}" y="{y+56+k*25}" class="sans" font-size="15" fill="{MUTED}"><tspan fill="{color}">▹ </tspan>{e(b)}</text>')
+            parts.append(f'    <text x="{lx+54}" y="{y+56+k*25}" class="sans" font-size="15" fill="{MUTED}"><tspan fill="{color}">▹ </tspan>{e(b)}</text>')
         parts.append("  </g>")
     extra = f"""
   <linearGradient id="vline" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{PINK}"/><stop offset=".5" stop-color="{VIOLET}"/><stop offset="1" stop-color="{TEAL}"/></linearGradient>"""

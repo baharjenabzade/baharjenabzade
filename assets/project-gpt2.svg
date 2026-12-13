@@ -28,8 +28,8 @@
     <path d="M-6,6 L6,-6 M-2,-6 H6 V2" stroke="#EDEBFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <text x="28" y="54" class="sans" font-size="27" font-weight="800" fill="#EDEBFF">GPT-2 Decipher</text>
-  <text x="28" y="92" class="sans" font-size="15.5" fill="#A6A3C7">Fine-tuned GPT-2 small that learns to</text>
-  <text x="28" y="115" class="sans" font-size="15.5" fill="#A6A3C7">decipher encrypted text.</text>
+  <text x="28" y="92" class="sans" font-size="15.5" fill="#A6A3C7">Inference pipeline for a fine-tuned GPT-2</text>
+  <text x="28" y="115" class="sans" font-size="15.5" fill="#A6A3C7">that deciphers encrypted text.</text>
   <rect x="28" y="150" width="70" height="28" rx="14" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".45"/><text x="40" y="169" class="mono" font-size="13" fill="#34D399">Python</text><rect x="105.6" y="150" width="77" height="28" rx="14" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".45"/><text x="117.6" y="169" class="mono" font-size="13" fill="#34D399">PyTorch</text><rect x="190.79999999999998" y="150" width="47" height="28" rx="14" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".45"/><text x="202.79999999999998" y="169" class="mono" font-size="13" fill="#34D399">NLP</text>
 </g>
 <rect x=".5" y=".5" width="589" height="199" rx="17.5" stroke="url(#spring)" stroke-opacity=".35"/>

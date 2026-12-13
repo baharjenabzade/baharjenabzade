@@ -43,9 +43,9 @@
     <circle r="3" fill="#FF8FB1" filter="url(#glow)" opacity="0"><animateMotion path="M165.0,118 L235.0,152" dur="2s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="2s" begin="2.5s" repeatCount="indefinite"/></circle>
     <circle cx="165.0" cy="118" r="16" stroke="#A78BFA" fill="none"><animate attributeName="r" values="16;30" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2s" repeatCount="indefinite"/></circle>
     <text x="54" y="222" class="sans" font-size="21" font-weight="700" fill="#EDEBFF">Federated Learning</text>
-    <text x="54" y="250" class="sans" font-size="14.5" fill="#A6A3C7">Personalized FL, secure</text>
-    <text x="54" y="271" class="sans" font-size="14.5" fill="#A6A3C7">clustering &amp; selective</text>
-    <text x="54" y="292" class="sans" font-size="14.5" fill="#A6A3C7">encryption. Privacy by design.</text>
+    <text x="54" y="250" class="sans" font-size="14.5" fill="#A6A3C7">Personalized FL, homomorphic</text>
+    <text x="54" y="271" class="sans" font-size="14.5" fill="#A6A3C7">encryption, secure clustering</text>
+    <text x="54" y="292" class="sans" font-size="14.5" fill="#A6A3C7">and DP-SGD. Privacy by design.</text>
   </g>
   <g class="card" style="animation-delay:0.15s">
     <rect x="320" y="24" width="270" height="282" rx="16" fill="#ffffff" fill-opacity=".035" stroke="#FF8FB1" stroke-opacity=".35"/>
@@ -64,8 +64,8 @@
     <circle r="3.4" fill="#FF8FB1" filter="url(#glow)"><animateMotion path="M455.0,80 L515.0,148 L395.0,148 Z" dur="4.5s" begin="-1.5s" repeatCount="indefinite"/></circle>
     <circle r="3.4" fill="#A78BFA" filter="url(#glow)"><animateMotion path="M455.0,80 L515.0,148 L395.0,148 Z" dur="4.5s" begin="-3.0s" repeatCount="indefinite"/></circle>
     <text x="344" y="222" class="sans" font-size="21" font-weight="700" fill="#EDEBFF">LLMs &amp; Agents</text>
-    <text x="344" y="250" class="sans" font-size="14.5" fill="#A6A3C7">Fine-tuning with LoRA/PEFT,</text>
-    <text x="344" y="271" class="sans" font-size="14.5" fill="#A6A3C7">RAG, and multi-agent systems</text>
+    <text x="344" y="250" class="sans" font-size="14.5" fill="#A6A3C7">PEFT / LoRA fine-tuning, RAG</text>
+    <text x="344" y="271" class="sans" font-size="14.5" fill="#A6A3C7">and multi-agent systems</text>
     <text x="344" y="292" class="sans" font-size="14.5" fill="#A6A3C7">that reason together.</text>
   </g>
   <g class="card" style="animation-delay:0.3s">
@@ -87,7 +87,7 @@
     <path d="M695.0,170 h-12 v-12" stroke="#5EEAD4" stroke-width="2.5" stroke-linecap="round"/>
     <path d="M795.0,170 h12 v-12" stroke="#5EEAD4" stroke-width="2.5" stroke-linecap="round"/>
     <text x="634" y="222" class="sans" font-size="21" font-weight="700" fill="#EDEBFF">Computer Vision</text>
-    <text x="634" y="250" class="sans" font-size="14.5" fill="#A6A3C7">Segmentation, restoration and</text>
+    <text x="634" y="250" class="sans" font-size="14.5" fill="#A6A3C7">Segmentation, diffusion and</text>
     <text x="634" y="271" class="sans" font-size="14.5" fill="#A6A3C7">geometric deep learning with</text>
     <text x="634" y="292" class="sans" font-size="14.5" fill="#A6A3C7">graph transformers.</text>
   </g>

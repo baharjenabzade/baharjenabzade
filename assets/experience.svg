@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="578" viewBox="0 0 1200 578" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="953" viewBox="0 0 1200 953" fill="none">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#0D0B1E"/><stop offset=".55" stop-color="#15103A"/><stop offset="1" stop-color="#0A1B2B"/>
@@ -12,53 +12,79 @@
   <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
     <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
-  <clipPath id="card"><rect width="1200" height="578" rx="18"/></clipPath>
+  <clipPath id="card"><rect width="1200" height="953" rx="18"/></clipPath>
   <linearGradient id="vline" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8FB1"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#5EEAD4"/></linearGradient></defs>
 <style>
   .sans{font-family:'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif} .mono{font-family:'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, monospace}
   .item{opacity:0;animation:slide .7s ease-out forwards} @keyframes slide{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
 </style>
 <g clip-path="url(#card)">
-  <rect width="1200" height="578" fill="url(#bg)"/>
-  <rect width="1200" height="578" fill="url(#dots)"/>
-  <line x1="250" y1="40" x2="250" y2="548" stroke="url(#vline)" stroke-width="3" stroke-linecap="round" stroke-dasharray="578" stroke-dashoffset="578">
-    <animate attributeName="stroke-dashoffset" to="0" dur="1.6s" fill="freeze"/></line>
+  <rect width="1200" height="953" fill="url(#bg)"/>
+  <rect width="1200" height="953" fill="url(#dots)"/>
+  <line x1="262" y1="40" x2="262" y2="923" stroke="url(#vline)" stroke-width="3" stroke-linecap="round" stroke-dasharray="953" stroke-dashoffset="953">
+    <animate attributeName="stroke-dashoffset" to="0" dur="2s" fill="freeze"/></line>
   <g class="item" style="animation-delay:0.30s">
-    <text x="216" y="66" text-anchor="end" class="mono" font-size="16" font-weight="700" fill="#FF8FB1">2026 — now</text>
-    <circle cx="250" cy="60" r="9" fill="#0D0B1E" stroke="#FF8FB1" stroke-width="3"/>
-    <circle cx="250" cy="60" r="9" stroke="#FF8FB1" fill="none"><animate attributeName="r" values="9;20" dur="2.2s" begin="0.30s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.2s" begin="0.30s" repeatCount="indefinite"/></circle>
-    <rect x="284" y="36" width="886" height="112" rx="14" fill="#ffffff" fill-opacity=".035" stroke="#FF8FB1" stroke-opacity=".25"/>
-    <text x="308" y="66" class="sans" font-size="20" font-weight="700" fill="#EDEBFF">Researcher <tspan fill="#FF8FB1" font-weight="600" font-size="16">  @ Shiraz University</tspan></text>
-    <text x="308" y="96" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#FF8FB1">▹ </tspan>Geometric DL: rooftop image orthorectification with local + global graph transformers</text>
-    <text x="308" y="121" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#FF8FB1">▹ </tspan>Teeth segmentation with transformers, data augmentation &amp; diffusion-based generation</text>
+    <text x="232" y="66" text-anchor="end" class="mono" font-size="15" font-weight="700" fill="#FF8FB1">Dec 2025 – now</text>
+    <circle cx="262" cy="60" r="9" fill="#0D0B1E" stroke="#FF8FB1" stroke-width="3"/>
+    <circle cx="262" cy="60" r="9" stroke="#FF8FB1" fill="none"><animate attributeName="r" values="9;20" dur="2.2s" begin="0.30s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.2s" begin="0.30s" repeatCount="indefinite"/></circle>
+    <rect x="292" y="36" width="878" height="116" rx="14" fill="#ffffff" fill-opacity=".035" stroke="#FF8FB1" stroke-opacity=".25"/>
+    <text x="316" y="66" class="sans" font-size="20" font-weight="700" fill="#EDEBFF">Research Assistant <tspan fill="#FF8FB1" font-weight="600" font-size="16">  @ Shiraz University</tspan></text>
+    <text x="316" y="96" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#FF8FB1">▹ </tspan>Transformer framework that turns rooftop perspective images into true orthographic views</text>
+    <text x="316" y="121" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#FF8FB1">▹ </tspan>Maps rooftop polygon vertices across coordinate spaces with local + global graph transformers</text>
   </g>
-  <g class="item" style="animation-delay:0.65s">
-    <text x="216" y="198" text-anchor="end" class="mono" font-size="16" font-weight="700" fill="#A78BFA">2025 — 2026</text>
-    <circle cx="250" cy="192" r="9" fill="#0D0B1E" stroke="#A78BFA" stroke-width="3"/>
-    <circle cx="250" cy="192" r="9" stroke="#A78BFA" fill="none"><animate attributeName="r" values="9;20" dur="2.2s" begin="0.65s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.2s" begin="0.65s" repeatCount="indefinite"/></circle>
-    <rect x="284" y="168" width="886" height="112" rx="14" fill="#ffffff" fill-opacity=".035" stroke="#A78BFA" stroke-opacity=".25"/>
-    <text x="308" y="198" class="sans" font-size="20" font-weight="700" fill="#EDEBFF">AI Researcher / ML Engineer <tspan fill="#A78BFA" font-weight="600" font-size="16">  @ Canada Prime Jobs</tspan></text>
-    <text x="308" y="228" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#A78BFA">▹ </tspan>Multi-agent LLM systems for resume parsing and candidate–job matching</text>
-    <text x="308" y="253" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#A78BFA">▹ </tspan>LLM-based assistant for mental-health screening (BehravanAI)</text>
+  <g class="item" style="animation-delay:0.60s">
+    <text x="232" y="198" text-anchor="end" class="mono" font-size="15" font-weight="700" fill="#A78BFA">Dec 2025 – Sep 2026</text>
+    <circle cx="262" cy="192" r="9" fill="#0D0B1E" stroke="#A78BFA" stroke-width="3"/>
+    <circle cx="262" cy="192" r="9" stroke="#A78BFA" fill="none"><animate attributeName="r" values="9;20" dur="2.2s" begin="0.60s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.2s" begin="0.60s" repeatCount="indefinite"/></circle>
+    <rect x="292" y="168" width="878" height="116" rx="14" fill="#ffffff" fill-opacity=".035" stroke="#A78BFA" stroke-opacity=".25"/>
+    <text x="316" y="198" class="sans" font-size="20" font-weight="700" fill="#EDEBFF">Research Assistant <tspan fill="#A78BFA" font-weight="600" font-size="16">  @ Shiraz University</tspan></text>
+    <text x="316" y="228" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#A78BFA">▹ </tspan>Fine-tuned SOTA transformer models for dental image segmentation + data augmentation</text>
+    <text x="316" y="253" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#A78BFA">▹ </tspan>Generated synthetic dental images with diffusion models to fight scarce medical data</text>
   </g>
-  <g class="item" style="animation-delay:1.00s">
-    <text x="216" y="330" text-anchor="end" class="mono" font-size="16" font-weight="700" fill="#5EEAD4">2024 — 2025</text>
-    <circle cx="250" cy="324" r="9" fill="#0D0B1E" stroke="#5EEAD4" stroke-width="3"/>
-    <circle cx="250" cy="324" r="9" stroke="#5EEAD4" fill="none"><animate attributeName="r" values="9;20" dur="2.2s" begin="1.00s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.2s" begin="1.00s" repeatCount="indefinite"/></circle>
-    <rect x="284" y="300" width="886" height="112" rx="14" fill="#ffffff" fill-opacity=".035" stroke="#5EEAD4" stroke-opacity=".25"/>
-    <text x="308" y="330" class="sans" font-size="20" font-weight="700" fill="#EDEBFF">Research Intern <tspan fill="#5EEAD4" font-weight="600" font-size="16">  @ IMDEA Networks Institute · Madrid</tspan></text>
-    <text x="308" y="360" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#5EEAD4">▹ </tspan>SAFE-PFL: personalized federated learning with secure clustering &amp; selective encryption</text>
-    <text x="308" y="385" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#5EEAD4">▹ </tspan>LoRA-based adaptation and communication-efficient distributed learning</text>
+  <g class="item" style="animation-delay:0.90s">
+    <text x="232" y="330" text-anchor="end" class="mono" font-size="15" font-weight="700" fill="#5EEAD4">May 2024 – Oct 2025</text>
+    <circle cx="262" cy="324" r="9" fill="#0D0B1E" stroke="#5EEAD4" stroke-width="3"/>
+    <circle cx="262" cy="324" r="9" stroke="#5EEAD4" fill="none"><animate attributeName="r" values="9;20" dur="2.2s" begin="0.90s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.2s" begin="0.90s" repeatCount="indefinite"/></circle>
+    <rect x="292" y="300" width="878" height="116" rx="14" fill="#ffffff" fill-opacity=".035" stroke="#5EEAD4" stroke-opacity=".25"/>
+    <text x="316" y="330" class="sans" font-size="20" font-weight="700" fill="#EDEBFF">Research Assistant <tspan fill="#5EEAD4" font-weight="600" font-size="16">  @ IMDEA Networks Institute · Madrid</tspan></text>
+    <text x="316" y="360" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#5EEAD4">▹ </tspan>SAFE-PFL: encrypts only 10% of parameters with no accuracy loss, at 12.68% overhead</text>
+    <text x="316" y="385" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#5EEAD4">▹ </tspan>Homomorphic encryption, secure clustering, DP-SGD · follow-up: federated LoRA for LLMs</text>
   </g>
-  <g class="item" style="animation-delay:1.35s">
-    <text x="216" y="462" text-anchor="end" class="mono" font-size="16" font-weight="700" fill="#FBBF24">Teaching</text>
-    <circle cx="250" cy="456" r="9" fill="#0D0B1E" stroke="#FBBF24" stroke-width="3"/>
-    <circle cx="250" cy="456" r="9" stroke="#FBBF24" fill="none"><animate attributeName="r" values="9;20" dur="2.2s" begin="1.35s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.2s" begin="1.35s" repeatCount="indefinite"/></circle>
-    <rect x="284" y="432" width="886" height="112" rx="14" fill="#ffffff" fill-opacity=".035" stroke="#FBBF24" stroke-opacity=".25"/>
-    <text x="308" y="462" class="sans" font-size="20" font-weight="700" fill="#EDEBFF">Teaching Assistant &amp; Instructor <tspan fill="#FBBF24" font-weight="600" font-size="16">  @ Shiraz University · Hour of Code</tspan></text>
-    <text x="308" y="492" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#FBBF24">▹ </tspan>TA for Data Structures and Algorithm Design — labs, problem solving, grading</text>
-    <text x="308" y="517" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#FBBF24">▹ </tspan>Taught programming to high-school students at Hour of Code</text>
+  <g class="item" style="animation-delay:1.20s">
+    <text x="232" y="462" text-anchor="end" class="mono" font-size="15" font-weight="700" fill="#FBBF24">Apr – Aug 2025</text>
+    <circle cx="262" cy="456" r="9" fill="#0D0B1E" stroke="#FBBF24" stroke-width="3"/>
+    <circle cx="262" cy="456" r="9" stroke="#FBBF24" fill="none"><animate attributeName="r" values="9;20" dur="2.2s" begin="1.20s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.2s" begin="1.20s" repeatCount="indefinite"/></circle>
+    <rect x="292" y="432" width="878" height="116" rx="14" fill="#ffffff" fill-opacity=".035" stroke="#FBBF24" stroke-opacity=".25"/>
+    <text x="316" y="462" class="sans" font-size="20" font-weight="700" fill="#EDEBFF">ML Engineer / AI Researcher <tspan fill="#FBBF24" font-weight="600" font-size="16">  @ Canada Prime Jobs · Vancouver</tspan></text>
+    <text x="316" y="492" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#FBBF24">▹ </tspan>LLM multi-agent recruitment workflows with Gemini, prompt engineering and RAG</text>
+    <text x="316" y="517" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#FBBF24">▹ </tspan>Data collection, evaluation and figures for two AI-recruitment manuscripts</text>
+  </g>
+  <g class="item" style="animation-delay:1.50s">
+    <text x="232" y="594" text-anchor="end" class="mono" font-size="15" font-weight="700" fill="#FF8FB1">Mar – Oct 2023</text>
+    <circle cx="262" cy="588" r="9" fill="#0D0B1E" stroke="#FF8FB1" stroke-width="3"/>
+    <circle cx="262" cy="588" r="9" stroke="#FF8FB1" fill="none"><animate attributeName="r" values="9;20" dur="2.2s" begin="1.50s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.2s" begin="1.50s" repeatCount="indefinite"/></circle>
+    <rect x="292" y="564" width="878" height="116" rx="14" fill="#ffffff" fill-opacity=".035" stroke="#FF8FB1" stroke-opacity=".25"/>
+    <text x="316" y="594" class="sans" font-size="20" font-weight="700" fill="#EDEBFF">B.Sc. Thesis Researcher <tspan fill="#FF8FB1" font-weight="600" font-size="16">  @ Shiraz University</tspan></text>
+    <text x="316" y="624" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#FF8FB1">▹ </tspan>Unsupervised Mamdani fuzzy system fusing VADER, AFINN, TextBlob &amp; SentiWordNet</text>
+    <text x="316" y="649" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#FF8FB1">▹ </tspan>Up to 83.7% accuracy, ~10% above prior fuzzy systems, with no large-scale training</text>
+  </g>
+  <g class="item" style="animation-delay:1.80s">
+    <text x="232" y="726" text-anchor="end" class="mono" font-size="15" font-weight="700" fill="#A78BFA">Jul – Sep 2022</text>
+    <circle cx="262" cy="720" r="9" fill="#0D0B1E" stroke="#A78BFA" stroke-width="3"/>
+    <circle cx="262" cy="720" r="9" stroke="#A78BFA" fill="none"><animate attributeName="r" values="9;20" dur="2.2s" begin="1.80s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.2s" begin="1.80s" repeatCount="indefinite"/></circle>
+    <rect x="292" y="696" width="878" height="91" rx="14" fill="#ffffff" fill-opacity=".035" stroke="#A78BFA" stroke-opacity=".25"/>
+    <text x="316" y="726" class="sans" font-size="20" font-weight="700" fill="#EDEBFF">Web Development Intern <tspan fill="#A78BFA" font-weight="600" font-size="16">  @ Asre Andishe · Shiraz</tspan></text>
+    <text x="316" y="756" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#A78BFA">▹ </tspan>GIS web app showing XML data on maps with OpenLayers, GeoServer, WFS and WMS</text>
+  </g>
+  <g class="item" style="animation-delay:2.10s">
+    <text x="232" y="833" text-anchor="end" class="mono" font-size="15" font-weight="700" fill="#5EEAD4">2019 – 2023</text>
+    <circle cx="262" cy="827" r="9" fill="#0D0B1E" stroke="#5EEAD4" stroke-width="3"/>
+    <circle cx="262" cy="827" r="9" stroke="#5EEAD4" fill="none"><animate attributeName="r" values="9;20" dur="2.2s" begin="2.10s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.2s" begin="2.10s" repeatCount="indefinite"/></circle>
+    <rect x="292" y="803" width="878" height="116" rx="14" fill="#ffffff" fill-opacity=".035" stroke="#5EEAD4" stroke-opacity=".25"/>
+    <text x="316" y="833" class="sans" font-size="20" font-weight="700" fill="#EDEBFF">Teaching &amp; Community <tspan fill="#5EEAD4" font-weight="600" font-size="16">  @ Shiraz University · IEEE WIE · ACM</tspan></text>
+    <text x="316" y="863" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#5EEAD4">▹ </tspan>TA for 3 terms: Algorithm Design, Data Structures · math tutor at Alvand Institute</text>
+    <text x="316" y="888" class="sans" font-size="15" fill="#A6A3C7"><tspan fill="#5EEAD4">▹ </tspan>Assistant to the president, IEEE Women in Engineering · Hour of Code volunteer</text>
   </g>
 </g>
-<rect x=".5" y=".5" width="1199" height="577" rx="17.5" stroke="url(#spring)" stroke-opacity=".35"/>
+<rect x=".5" y=".5" width="1199" height="952" rx="17.5" stroke="url(#spring)" stroke-opacity=".35"/>
 </svg>
